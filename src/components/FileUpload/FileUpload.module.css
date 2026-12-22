@@ -1,0 +1,71 @@
+.dropzone {
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  padding: 48px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 150ms ease, background 150ms ease, transform 150ms ease, box-shadow 150ms ease;
+}
+
+.dropzone:hover {
+  border-color: var(--color-accent);
+  background: var(--color-accent-light);
+  box-shadow: 0 4px 16px rgba(16, 24, 32, 0.06);
+}
+
+.active {
+  border-color: var(--color-accent);
+  background: var(--color-accent-light);
+  transform: scale(1.015);
+  box-shadow: 0 8px 24px rgba(47, 111, 94, 0.15);
+}
+
+.icon {
+  font-size: 36px;
+  margin-bottom: 8px;
+  display: inline-block;
+  transition: transform 200ms ease;
+}
+
+.dropzone:hover .icon {
+  transform: translateY(-3px);
+}
+
+.iconActive {
+  transform: scale(1.15) translateY(-4px);
+}
+
+@keyframes fileUploadSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinnerLg {
+  width: 36px;
+  height: 36px;
+  margin: 0 auto 8px;
+  border: 3px solid var(--color-accent-light);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: fileUploadSpin 700ms linear infinite;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 4px 0;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.error {
+  margin-top: 12px;
+  color: var(--color-danger);
+  font-size: 13px;
+}

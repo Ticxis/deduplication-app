@@ -1,0 +1,58 @@
+.wrapper {
+  max-height: 420px;
+  overflow: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--color-border);
+  white-space: nowrap;
+  transition: background 100ms ease;
+}
+
+.table thead th {
+  position: sticky;
+  top: 0;
+  background: var(--color-bg);
+  z-index: 1;
+  font-weight: 600;
+  box-shadow: 0 1px 0 var(--color-border);
+}
+
+.table tbody tr:not(.removedRow):not(.keptRow):hover td {
+  background: var(--color-bg);
+}
+
+.indexCol {
+  color: var(--color-text-muted);
+  width: 1%;
+}
+
+.removedRow td {
+  background: var(--color-danger-light);
+  text-decoration: line-through;
+  opacity: 0.75;
+}
+
+.keptRow td {
+  background: var(--color-accent-light);
+}
+
+.truncatedNotice {
+  margin: 0;
+  padding: 8px 10px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+  border-top: 1px solid var(--color-border);
+}
